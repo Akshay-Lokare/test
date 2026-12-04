@@ -1,3 +1,4 @@
+// mvn archetype:generate -DgroupId=com.example -DartifactId=maven-demo -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 pipeline {
     agent any
 
