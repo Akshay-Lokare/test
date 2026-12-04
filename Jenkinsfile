@@ -1,4 +1,3 @@
-// mvn archetype:generate -DgroupId=com.example -DartifactId=maven-demo -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 pipeline {
     agent any
 
@@ -38,3 +37,6 @@ pipeline {
     }
 
 }
+
+// mvn archetype:generate -DgroupId=com.example -DartifactId=maven-demo -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+// java -cp target\student-app-1.0-SNAPSHOT.jar com.example.App
